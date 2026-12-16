@@ -18,3 +18,4 @@ Práctica desarrollada para la **Facultad de Ciencias Informáticas**, enfocada 
 
 ```bash
 python calificaciones_funcional.py
+```
